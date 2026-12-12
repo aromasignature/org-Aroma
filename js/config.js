@@ -114,12 +114,9 @@ const DEFAULT_SHOWCASE_SLIDES = [
   { id: "showcase-7", img: "Images/Coursel/Whitening.png", title: "Ultra Whitening Kit", category: "Facial Kit", enabled: true },
   { id: "showcase-8", img: "Images/Coursel/Vitamin C.png", title: "Vitamin C Brightening Kit", category: "Facial Kit", enabled: true },
   { id: "showcase-9", img: "Images/Coursel/Dandruff.png", title: "Anti Dandruff Kit", category: "Facial Kit", enabled: true },
-  { id: "showcase-10", img: "Images/Coursel/Nanoplastia.png", title: "Nano Plastia Kit", category: "Facial Kit", enabled: true },
   { id: "showcase-11", img: "Images/Coursel/Fruit.png", title: "Fruit Extracts Revitalizing Kit", category: "Facial Kit", enabled: true },
   { id: "showcase-12", img: "Images/Coursel/AntiA.png", title: "Anti-Aging Facial Kit", category: "Facial Kit", enabled: true },
-  { id: "showcase-13", img: "Images/Coursel/Keratin.png", title: "Keratin Treatment", category: "Hair Treatment", enabled: true },
-  { id: "showcase-14", img: "Images/Coursel/Hairspa.png", title: "HairSpa Treatment", category: "Hair Treatment", enabled: true },
-  { id: "showcase-15", img: "Images/Coursel/Botox.png", title: "Botox Treatment", category: "Hair Treatment", enabled: true },
+
 
 ];
 

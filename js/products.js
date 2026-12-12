@@ -796,131 +796,6 @@ let PRODUCTS_DATA = [
     "isNew": false
   },
 
-  ////////////////////////////////////////KERATIN HAIR TREATMENT////////////////////////////////////////////////////////////////////////
-  {
-    "id": "keratin-hair-treatment",
-    "name": "Aroma Signature+ Keratin Hair Treatment",
-    "category": "hair-treatment",
-    "description": "Keratin Hair Treatment. Enriched with Keratin, this premium hair treatment helps reduce frizz, improve hair texture, and enhance your hair's natural shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and radiant.",
-    "fullDescription": "Keratin Hair Treatment. Reveal naturally smooth and shiny hair with the Aroma Signature+ Keratin Hair Treatment. Enriched with Keratin, this premium treatment helps reduce frizz, improve hair texture, and enhance your hair's natural shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and radiant after every use. Perfect for regular hair care and special occasions alike.",
-    "images": [
-      "Images/Keratin Kit.png",
-    ],
-    "price": 1299,
-    "oldPrice": 1599,
-    "rating": 4.8,
-    "reviewCount": 142,
-    "packs": [
-      "300ml <br> (60ml x 4 & extra 60ml treatment)",
-      "480ml <br> (120ml x 4)"
-    ],
-    "packPrices": [
-      4495,
-      5095
-    ],
-    "concerns": [
-      "Frizzy Hair",
-      "Damaged Hair",
-      "Dry Hair",
-      "Chemically Treated Hair",
-      "Lack of Shine",
-      "Split-End Prone Hair"
-    ],
-    "productType": "Hair Treatment",
-    "details": {
-      "Hair Type": "All Types Hair",
-      "keyIngredients": "Keratin Protein, Argan Oil, Coconut Oil, Aloe Vera, Vitamin E, Shea Butter, Collagen.",
-      "howToUse": "<b>Step 1 – Purifying Shampoo</b> <br>Wet the hair thoroughly and apply the Purifying Shampoo. Gently massage into the scalp and hair, then rinse thoroughly. Repeat if required.<br> <b>Step 2 – Keratin Protein Treatment</b> <br>Towel-dry the hair and apply the Keratin Protein Treatment evenly from roots to lengths, avoiding direct contact with the scalp. Distribute thoroughly and leave it on as directed before proceeding to styling/rinsing as recommended.<br><b>Step 3 – Protein Care Shampoo</b> <br>After the treatment process, cleanse the hair gently with Protein Care Shampoo. Massage lightly through the scalp and lengths, then rinse thoroughly. <br><b>Step 4 – Protein Care Conditioner</b> <br>Apply Protein Care Conditioner evenly through the lengths and ends of the hair. Leave for a few minutes and rinse thoroughly for soft, smooth, and manageable-looking hair.",
-      "benefits": "Keratin Infusion, Frizz Control, Shine Enhancement, Strengthening, Smoothness, Hydration, Damage Repair."
-    },
-    "isBestSeller": true,
-    "isFeatured": false,
-    "isNew": false
-  },
-
-  ////////////////////////////////////////HAIR BOTOX TREATMENT////////////////////////////////////////////////////////////////////////
-  {
-    "id": "botox-hair-treatment",
-    "name": "Aroma Signature+ Hair Botox Treatment",
-    "category": "hair-treatment",
-    "description": "Hair Botox Treatment. Enriched with a blend of nourishing ingredients, this premium hair treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
-    "fullDescription": "Hair Botox Treatment. Reveal naturally smooth and shiny hair with the Aroma Signature+ Hair Botox Treatment. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized after every use. Perfect for regular hair care and special occasions alike.",
-    "images": [
-      "Images/Hair Botox Kit.png",
-    ],
-    "price": 1299,
-    "oldPrice": 1599,
-    "rating": 4.8,
-    "reviewCount": 142,
-    "packs": [
-      "300ml <br> (60ml x 4 & extra 60ml treatment)",
-      "480ml <br> (120ml x 4)"
-    ],
-    "packPrices": [
-      4995,
-      5595
-    ],
-    "concerns": [
-      "Frizzy Hair",
-      "Damaged Hair",
-      "Dry Hair",
-      "Chemically Treated Hair",
-      "Lack of Shine",
-      "Split-End Prone Hair"
-    ],
-    "productType": "Hair Treatment",
-    "details": {
-      "Hair Type": "All Types Hair",
-      "keyIngredients": "Keratin Protein, Argan Oil, Coconut Oil, Aloe Vera, Vitamin E, Shea Butter, Collagen.",
-      "howToUse": "<b>Step 1 – Purifying Shampoo</b> <br>Wet the hair thoroughly and apply the Purifying Shampoo. Gently massage into the scalp and hair, then rinse thoroughly. Repeat if required.<br> <b>Step 2 – Hair Botox Treatment</b> <br>Towel-dry the hair and apply the Hair Botox Treatment evenly from roots to lengths, avoiding direct contact with the scalp. Distribute thoroughly and leave it on as directed before proceeding to styling/rinsing as recommended.<br><b>Step 3 – Protein Care Shampoo</b> <br>After the treatment process, cleanse the hair gently with Protein Care Shampoo. Massage lightly through the scalp and lengths, then rinse thoroughly. <br><b>Step 4 – Protein Care Conditioner</b> <br>Apply Protein Care Conditioner evenly through the lengths and ends of the hair. Leave for a few minutes and rinse thoroughly for soft, smooth, and manageable-looking hair.",
-      "benefits": "Deep Nourishment, Frizz Control, Shine Enhancement, Strengthening, Smoothness, Hydration, Damage Repair, Improved Manageabilty"
-    },
-    "isBestSeller": true,
-    "isFeatured": false,
-    "isNew": false
-  },
-
-  ////////////////////////////////////////NANOPLASTIA TREATMENT////////////////////////////////////////////////////////////////////////
-  {
-    "id": "nanoplastia-treatment",
-    "name": "Aroma Signature+ Brazillian Nanoplastia Treatment",
-    "category": "hair-treatment",
-    "description": "Nanoplastia Treatment. Reveal naturally smooth and shiny hair with the Aroma Signature+ Nanoplastia Treatment. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
-    "fullDescription": "Nanoplastia Treatment. Reveal naturally smooth and shiny hair with the Aroma Signature+ Nanoplastia Treatment. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized after every use. Perfect for regular hair care and special occasions alike.",
-    "images": [
-      "Images/Nanoplastia Kit.png",
-    ],
-    "price": 1299,
-    "oldPrice": 1599,
-    "rating": 4.8,
-    "reviewCount": 142,
-    "packs": [
-      "300ml <br> (60ml x 4 & extra 60ml treatment)",
-      "480ml <br> (120ml x 4)"
-    ],
-    "packPrices": [
-      4995,
-      5595
-    ],
-    "concerns": [
-      "Frizzy Hair",
-      "Damaged Hair",
-      "Dry Hair",
-      "Chemically Treated Hair",
-      "Lack of Shine",
-      "Split-End Prone Hair"
-    ],
-    "productType": "Hair Treatment",
-    "details": {
-      "Hair Type": "All Types Hair",
-      "keyIngredients": "Keratin Protein, Argan Oil, Coconut Oil, Aloe Vera, Vitamin E, Shea Butter, Collagen.",
-      "howToUse": "<b>Step 1 – Purifying Shampoo</b> <br>Wet the hair thoroughly and apply the Purifying Shampoo. Gently massage into the scalp and hair, then rinse thoroughly. Repeat if required.<br> <b>Step 2 – Nanoplastia Treatment</b> <br>Towel-dry the hair and apply the Nanoplastia Treatment evenly from roots to lengths, avoiding direct contact with the scalp. Distribute thoroughly and leave it on as directed before proceeding to styling/rinsing as recommended.<br><b>Step 3 – Protein Care Shampoo</b> <br>After the treatment process, cleanse the hair gently with Protein Care Shampoo. Massage lightly through the scalp and lengths, then rinse thoroughly. <br><b>Step 4 – Protein Care Conditioner</b> <br>Apply Protein Care Conditioner evenly through the lengths and ends of the hair. Leave for a few minutes and rinse thoroughly for soft, smooth, and manageable-looking hair.",
-      "benefits": "Deep Nourishment, Frizz Control, Shine Enhancement, Strengthening, Smoothness, Hydration, Damage Repair, Improved Manageabilty"
-    },
-    "isBestSeller": true,
-    "isFeatured": true,
-    "isNew": false
-  },
 
   ////////////////////////////////////////ANTI DANDRUFF KIT////////////////////////////////////////////////////////
   {
@@ -936,9 +811,6 @@ let PRODUCTS_DATA = [
     "oldPrice": 1599,
     "rating": 4.8,
     "reviewCount": 142,
-    "packs": [
-      "140ml"
-    ],
     "packPrices": [
       595
     ],
@@ -962,7 +834,7 @@ let PRODUCTS_DATA = [
     "isNew": false
   },
 
-  ////////////////////////////////////////PURIFYING SHAMPOO////////////////////////////////////////////////////////////////////////
+  ////////////////////////////////////////PROTEIN CARE SHAMPOO////////////////////////////////////////////////////////////////////////
   {
     "id": "protein-care-shampoo",
     "name": "Aroma Signature+ Protein Care Shampoo",
@@ -970,7 +842,7 @@ let PRODUCTS_DATA = [
     "description": "Protein Care Shampoo. Enriched with a blend of nourishing ingredients, this premium shampoo helps cleanse the scalp, remove impurities, and prepare hair for treatments. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
     "fullDescription": " Protein Care Shampoo. Reveal naturally smooth and shiny hair with the Aroma Signature+ Protein Care Shampoo. Enriched with a blend of nourishing ingredients, this premium shampoo helps cleanse the scalp, remove impurities, and prepare hair for treatments. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized after every use. Perfect for regular hair care and special occasions alike.",
     "images": [
-      "Images/Hair Care Shampoo.png",
+      "Images/protein-shampoo.png",
     ],
     "price": 1299,
     "oldPrice": 1599,
@@ -978,15 +850,13 @@ let PRODUCTS_DATA = [
     "reviewCount": 142,
     "packs": [
       "120ml",
-      "200ml",
       "500ml",
       "1000ml"
     ],
     "packPrices": [
       595,
-      995,
-      2495,
-      4800
+      1995,
+      2995
     ],
     "concerns": [
       "Oily Scalp",
@@ -999,9 +869,9 @@ let PRODUCTS_DATA = [
     "productType": "Hair Care",
     "details": {
       "Hair Type": "All Types Hair",
-      "keyIngredients": "Tea Tree Extract, Aloe Vera, Green Tea Extract, Mint Extract, Vitamin E, Glycerin.",
-      "howToUse": "Wet the hair thoroughly and apply the Purifying Shampoo. Gently massage into the scalp and hair, then rinse thoroughly. Repeat if required.",
-      "benefits": "Deep Cleansing, Oil Control, Build-Up Removal, Scalp Refreshing, Impurity Removal, Freshness, Lightweight Feel, Treatment Preparation."
+      "keyIngredients": "Protein, Biotin, Amino Acids, Keratin, Hydrolyzed Wheat Protein, Panthenol.",
+      "howToUse": "Wet the hair thoroughly and apply the Protein Care Shampoo. Gently massage into the scalp and hair, then rinse thoroughly. Repeat if required.",
+      "benefits": "Hair Strengthening, Breakage Reduction, Shine Enhancement, Repair, Nourishment, Smoothness, Hair Fall Control."
     },
     "isBestSeller": true,
     "isFeatured": true,
@@ -1016,7 +886,7 @@ let PRODUCTS_DATA = [
     "description": "Purifying Shampoo. Enriched with a blend of nourishing ingredients, this premium shampoo helps cleanse the scalp, remove impurities, and prepare hair for treatments. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
     "fullDescription": "Purifying Shampoo. Reveal naturally smooth and shiny hair with the Aroma Signature+ Purifying Shampoo. Enriched with a blend of nourishing ingredients, this premium shampoo helps cleanse the scalp, remove impurities, and prepare hair for treatments. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized after every use. Perfect for regular hair care and special occasions alike.",
     "images": [
-      "Images/Purifying Shampoo.png",
+      "Images/shampoo.png",
     ],
     "price": 1299,
     "oldPrice": 1599,
@@ -1024,20 +894,16 @@ let PRODUCTS_DATA = [
     "reviewCount": 142,
     "packs": [
       "120ml",
-      "200ml",
       "500ml",
       "1000ml"
     ],
     "packPrices": [
       595,
-      995,
-      2495,
-      4800
+      1995,
+      2995
     ],
     "concerns": [
       "Oily Scalp",
-      "Damaged Hair",
-      "Dry Hair",
       "Chemically Treated Hair",
       "Heavy & Lifeless Hair",
       "Pre-Treatment Cleansing"
@@ -1062,7 +928,7 @@ let PRODUCTS_DATA = [
     "description": "Protein Care Conditioner. Enriched with a blend of nourishing ingredients, this premium conditioner helps cleanse the scalp, remove impurities, and prepare hair for treatments. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
     "fullDescription": " Protein Care Conditioner. Reveal naturally smooth and shiny hair with the Aroma Signature+ Protein Care Conditioner. Enriched with a blend of nourishing ingredients, this premium conditioner helps cleanse the scalp, remove impurities, and prepare hair for treatments. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized after every use. Perfect for regular hair care and special occasions alike.",
     "images": [
-      "Images/Conditioner.png",
+      "Images/protein-conditioner.png",
     ],
     "price": 1299,
     "oldPrice": 1599,
@@ -1070,15 +936,13 @@ let PRODUCTS_DATA = [
     "reviewCount": 142,
     "packs": [
       "120ml",
-      "200ml",
       "500ml",
       "1000ml"
     ],
     "packPrices": [
       595,
-      995,
-      2495,
-      4800
+      1995,
+      2995
     ],
     "concerns": [
       "Tangled Hair",
@@ -1100,27 +964,25 @@ let PRODUCTS_DATA = [
     "isNew": false
   },
 
-  ////////////////////////////////////////HAIR SPA CREAM////////////////////////////////////////////////////////
+  ////////////////////////////////////////PROTEIN HAIR SPA CREAM////////////////////////////////////////////////////////
   {
-    "id": "hair-spa-cream",
-    "name": "Aroma Signature+ Hair Spa Cream",
+    "id": "protein-hair-spa-cream",
+    "name": "Aroma Signature+ Protein Hair Spa Cream",
     "category": "hair-care",
-    "description": "Hair Spa Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
-    "fullDescription": "Hair Spa Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
+    "description": "Protein Hair Spa Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
+    "fullDescription": "Protein Hair Spa Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
     "images": [
-      "Images/hairspa.png",
+      "Images/protein-spa.jpg",
     ],
     "price": 1299,
     "oldPrice": 1599,
     "rating": 4.8,
     "reviewCount": 142,
     "packs": [
-      "250ml",
-      "500ml",
+      "500ml"
     ],
     "packPrices": [
-      600,
-      1200
+      895
     ],
     "concerns": [
       "Tangled Hair",
@@ -1142,31 +1004,25 @@ let PRODUCTS_DATA = [
     "isNew": false
   },
 
-  ////////////////////////////////////////KERATIN TREATMENT CREAM////////////////////////////////////////////////////////
+  ////////////////////////////////////////BRAZILLIAN BOTOX HAIR SPA CREAM////////////////////////////////////////////////////////
   {
-    "id": "keratin-treatment-cream",
-    "name": "Aroma Signature+ Keratin Treatment Cream",
+    "id": "botox-hair-spa-cream",
+    "name": "Aroma Signature+ Brazillian Botox Hair Spa Cream",
     "category": "hair-care",
-    "description": "Keratin Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore and protect hair from damage. It deeply conditions, smooths, and adds shine to hair, leaving it looking healthy and vibrant.",
-    "fullDescription": " Keratin Treatment Cream. Reveal naturally smooth and shiny hair with the Aroma Signature+ Keratin Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore and protect hair from damage. It deeply conditions, smooths, and adds shine to hair, leaving it looking healthy and vibrant after every use. Perfect for regular hair care and special occasions alike.",
+    "description": "Brazillian Botox Hair Spa Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
+    "fullDescription": "Brazillian Botox Hair Spa Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
     "images": [
-      "Images/Keratin.png",
+      "Images/botox-spa.png",
     ],
     "price": 1299,
     "oldPrice": 1599,
     "rating": 4.8,
     "reviewCount": 142,
     "packs": [
-      "120ml",
-      "200ml",
-      "500ml",
-      "1000ml"
+      "500ml"
     ],
     "packPrices": [
-      3310,
-      5500,
-      13790,
-      25995
+      1495
     ],
     "concerns": [
       "Tangled Hair",
@@ -1179,9 +1035,9 @@ let PRODUCTS_DATA = [
     "productType": "Hair Care",
     "details": {
       "Hair Type": "All Types Hair",
-      "keyIngredients": "Tea Tree Extract, Aloe Vera, Green Tea Extract, Mint Extract, Vitamin E, Glycerin.",
-      "howToUse": "Wash hair thoroughly with Purifying Shampoo, towel-dry, and apply the Keratin Treatment Cream evenly section by section while avoiding the scalp. Leave it on for 20–30 minutes, then rinse thoroughly and blow-dry completely. Finish by straightening small sections with a flat iron to seal the treatment and achieve smooth, shiny, manageable hair.",
-      "benefits": "Hair Smoothing, Frizz Control, Deep Conditioning, Damage Care, Softness, Shine Enhancement, Nourishment, Strengthening, Improved Manageability, Texture Refinement."
+      "keyIngredients": "Keratin Protein, Amino Acids, Argan Oil, Coconut Oil, Collagen, Vitamin E, Aloe Vera, Hyaluronic Acid. Tea Tree Extract, Aloe Vera, Green Tea Extract, Mint Extract, Vitamin E, Glycerin.",
+      "howToUse": "Wash hair thoroughly with Purifying Shampoo, towel-dry, and apply the Hair Spa Cream evenly section by section while avoiding the scalp. Leave it on for 20–30 minutes, then rinse thoroughly and blow-dry completely. Finish by straightening small sections with a flat iron to seal the treatment and achieve smooth, shiny, manageable hair.",
+      "benefits": "Frizz Control, Hair Smoothing, Straightening Effect, Deep Nourishment, Shine Enhancement, Softness, Texture Refinement, Improved Manageability, Damage Care, Sleek Finish."
     },
     "isBestSeller": true,
     "isFeatured": false,
@@ -1190,13 +1046,13 @@ let PRODUCTS_DATA = [
 
   ////////////////////////////////////////HAIR BOTOX TREATMENT CREAM////////////////////////////////////////////////////////
   {
-    "id": "botox-treatment-cream",
-    "name": "Aroma Signature+ Hair Botox Treatment Cream",
+    "id": "hairbotox-treatment-cream",
+    "name": "Aroma Signature+ Brazillian Botox Treatment Cream",
     "category": "hair-care",
-    "description": "Hair Botox Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
-    "fullDescription": " Hair Botox Treatment Cream. Reveal naturally smooth and shiny hair with the Aroma Signature+ Hair Botox Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore and protect hair from damage. It deeply conditions, smooths, and adds shine to hair, leaving it looking healthy and vibrant after every use. Perfect for regular hair care and special occasions alike.",
+    "description": "Brazillian Botox Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
+    "fullDescription": "Brazilian Botox Treatment Cream. Reveal naturally smooth and shiny hair with the Aroma Signature+ Brazilian Botox Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore and protect hair from damage. It deeply conditions, smooths, and adds shine to hair, leaving it looking healthy and vibrant after every use. Perfect for regular hair care and special occasions alike.",
     "images": [
-      "Images/Hair Botox.png",
+      "Images/botox-cream.png",
     ],
     "price": 1299,
     "oldPrice": 1599,
@@ -1204,61 +1060,13 @@ let PRODUCTS_DATA = [
     "reviewCount": 142,
     "packs": [
       "120ml",
-      "200ml",
-      "500ml",
-      "1000ml"
-    ],
-    "packPrices": [
-      3810,
-      6350,
-      15875,
-      31995
-    ],
-    "concerns": [
-      "Tangled Hair",
-      "Damaged Hair",
-      "Dry Hair",
-      "Chemically Treated Hair",
-      "Heavy & Lifeless Hair",
-      "Frizzy Hair"
-    ],
-    "productType": "Hair Care",
-    "details": {
-      "Hair Type": "All Types Hair",
-      "keyIngredients": "Tea Tree Extract, Aloe Vera, Green Tea Extract, Mint Extract, Vitamin E, Glycerin.",
-      "howToUse": "Wash hair thoroughly with Purifying Shampoo, towel-dry, and apply the Hair Botox Treatment Cream evenly section by section while avoiding the scalp. Leave it on for 20–30 minutes, then rinse thoroughly and blow-dry completely. Finish by straightening small sections with a flat iron to seal the treatment and achieve smooth, shiny, manageable hair.",
-      "benefits": "Hair Smoothing, Frizz Control, Deep Conditioning, Damage Care, Softness, Shine Enhancement, Nourishment, Strengthening, Improved Manageability, Texture Refinement."
-    },
-    "isBestSeller": true,
-    "isFeatured": false,
-    "isNew": false
-  },
-
-  ////////////////////////////////////////NANOPLASTIA TREATMENT CREAM////////////////////////////////////////////////////////
-  {
-    "id": "nanoplastia-treatment-cream",
-    "name": "Aroma Signature+ Brazillian Nanoplastia Treatment Cream",
-    "category": "hair-care",
-    "description": "Nanoplastia Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore hair health, reduce frizz, and enhance shine. It deeply nourishes, strengthens hair strands, and leaves your hair looking smooth, soft, and revitalized.",
-    "fullDescription": " Nanoplastia Treatment Cream. Reveal naturally smooth and shiny hair with the Aroma Signature+ Nanoplastia Treatment Cream. Enriched with a blend of nourishing ingredients, this premium treatment helps restore and protect hair from damage. It deeply conditions, smooths, and adds shine to hair, leaving it looking healthy and vibrant after every use. Perfect for regular hair care and special occasions alike.",
-    "images": [
-      "Images/Nanoplatia.png",
-    ],
-    "price": 1299,
-    "oldPrice": 1599,
-    "rating": 4.8,
-    "reviewCount": 142,
-    "packs": [
-      "120ml",
-      "200ml",
       "500ml",
       "1000ml"
     ],
     "packPrices": [
       4510,
-      7515,
-      18790,
-      35995
+      12000,
+      24000
     ],
     "concerns": [
       "Tangled Hair",
@@ -1365,7 +1173,7 @@ let PRODUCTS_DATA = [
 
 
 
-// Canonical category normalization utility
+// Canonical category normalization utility                                                                                         
 function normalizeCategory(category) {
   if (!category) return "";
   if (Array.isArray(category)) {

@@ -181,37 +181,167 @@ function initProductCarousel() {
   const dotsContainer = document.getElementById('carousel-dots-container');
   const wrapper = document.getElementById('home-carousel-wrapper');
 
-  if (!track || !prevBtn || !nextBtn || !dotsContainer) return;
+  if (!track || track.dataset.carouselInitialized === 'true') return;
 
-  const slides = Array.from(track.children);
-  const dots = Array.from(dotsContainer.children);
-  let currentIndex = 0;
-  let autoplayTimer = null;
+  if (typeof window.__cleanupProductCarousel === 'function') {
+    window.__cleanupProductCarousel();
+  }
 
-  const updateCarousel = (index) => {
-    currentIndex = (index + slides.length) % slides.length;
-    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+  const originalSlides = Array.from(track.children);
+  const totalSlides = originalSlides.length;
+  if (totalSlides === 0) return;
 
+  track.dataset.carouselInitialized = 'true';
+
+  const dots = dotsContainer ? Array.from(dotsContainer.children) : [];
+  const AUTOPLAY_INTERVAL_MS = 1500;
+  const TRANSITION_DURATION_MS = 800;
+
+  const updateDots = (logicalIndex) => {
     dots.forEach((dot, i) => {
-      dot.classList.toggle('is-active', i === currentIndex);
+      dot.classList.toggle('is-active', i === logicalIndex);
+      dot.setAttribute('aria-current', i === logicalIndex ? 'true' : 'false');
     });
   };
 
-  prevBtn.addEventListener('click', () => {
-    updateCarousel(currentIndex - 1);
-    resetAutoplay();
-  });
+  if (totalSlides === 1) {
+    track.style.transform = 'translateX(0%)';
+    updateDots(0);
+    return;
+  }
 
-  nextBtn.addEventListener('click', () => {
-    updateCarousel(currentIndex + 1);
-    resetAutoplay();
-  });
+  // Clone boundary slides so infinite looping always slides seamlessly in direction
+  const firstClone = originalSlides[0].cloneNode(true);
+  const lastClone = originalSlides[totalSlides - 1].cloneNode(true);
+  firstClone.setAttribute('aria-hidden', 'true');
+  lastClone.setAttribute('aria-hidden', 'true');
+  firstClone.dataset.clone = 'true';
+  lastClone.dataset.clone = 'true';
+  track.appendChild(firstClone);
+  track.insertBefore(lastClone, originalSlides[0]);
+
+  let trackIndex = 1;
+  let currentIndex = 0;
+  let autoplayTimer = null;
+  let transitionFallbackTimer = null;
+  let isHovered = false;
+
+  const setTranslate = (index, animate = true) => {
+    if (!animate) {
+      track.style.transition = 'none';
+    } else {
+      track.style.transition = '';
+    }
+    track.style.transform = `translateX(-${index * 100}%)`;
+    if (!animate) {
+      void track.offsetWidth;
+      track.style.transition = '';
+    }
+  };
+
+  const normalizeBoundary = () => {
+    if (transitionFallbackTimer) {
+      clearTimeout(transitionFallbackTimer);
+      transitionFallbackTimer = null;
+    }
+    if (trackIndex === 0) {
+      trackIndex = totalSlides;
+      setTranslate(trackIndex, false);
+    } else if (trackIndex === totalSlides + 1) {
+      trackIndex = 1;
+      setTranslate(trackIndex, false);
+    }
+  };
+
+  const scheduleBoundaryFallback = () => {
+    if (transitionFallbackTimer) {
+      clearTimeout(transitionFallbackTimer);
+      transitionFallbackTimer = null;
+    }
+    if (trackIndex === 0 || trackIndex === totalSlides + 1) {
+      transitionFallbackTimer = setTimeout(normalizeBoundary, TRANSITION_DURATION_MS + 80);
+    }
+  };
+
+  const nextSlide = () => {
+    normalizeBoundary();
+    trackIndex += 1;
+    currentIndex = (currentIndex + 1) % totalSlides;
+    updateDots(currentIndex);
+    setTranslate(trackIndex, true);
+    scheduleBoundaryFallback();
+  };
+
+  const prevSlide = () => {
+    normalizeBoundary();
+    trackIndex -= 1;
+    currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+    updateDots(currentIndex);
+    setTranslate(trackIndex, true);
+    scheduleBoundaryFallback();
+  };
+
+  const goToSlide = (logicalIndex) => {
+    normalizeBoundary();
+    const bounded = ((logicalIndex % totalSlides) + totalSlides) % totalSlides;
+    currentIndex = bounded;
+    trackIndex = bounded + 1;
+    updateDots(currentIndex);
+    setTranslate(trackIndex, true);
+  };
+
+  const onTransitionEnd = (e) => {
+    if (e.target === track && e.propertyName === 'transform') {
+      normalizeBoundary();
+    }
+  };
+  track.addEventListener('transitionend', onTransitionEnd);
+
+  const stopAutoplay = () => {
+    if (autoplayTimer) {
+      clearInterval(autoplayTimer);
+      autoplayTimer = null;
+    }
+  };
+
+  const startAutoplay = () => {
+    stopAutoplay();
+    if (isHovered || document.hidden) return;
+    autoplayTimer = setInterval(() => {
+      if (!document.hidden && !isHovered) {
+        nextSlide();
+      }
+    }, AUTOPLAY_INTERVAL_MS);
+  };
+
+  const resetAutoplay = () => {
+    stopAutoplay();
+    if (!isHovered && !document.hidden) {
+      startAutoplay();
+    }
+  };
+
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      resetAutoplay();
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      resetAutoplay();
+    });
+  }
 
   dots.forEach(dot => {
     dot.addEventListener('click', (e) => {
-      const slideIndex = parseInt(e.target.dataset.slide, 10);
-      updateCarousel(slideIndex);
-      resetAutoplay();
+      const slideIndex = parseInt(e.currentTarget.dataset.slide, 10);
+      if (!Number.isNaN(slideIndex)) {
+        goToSlide(slideIndex);
+        resetAutoplay();
+      }
     });
   });
 
@@ -222,8 +352,9 @@ function initProductCarousel() {
 
   track.addEventListener('touchstart', (e) => {
     startX = e.touches[0].clientX;
+    currentX = startX;
     isSwiping = true;
-    clearInterval(autoplayTimer);
+    stopAutoplay();
   }, { passive: true });
 
   track.addEventListener('touchmove', (e) => {
@@ -236,31 +367,50 @@ function initProductCarousel() {
     const diffX = startX - currentX;
     if (Math.abs(diffX) > 40) {
       if (diffX > 0) {
-        updateCarousel(currentIndex + 1);
+        nextSlide();
       } else {
-        updateCarousel(currentIndex - 1);
+        prevSlide();
       }
     }
     isSwiping = false;
     resetAutoplay();
   });
 
-  // Autoplay functionality
-  const startAutoplay = () => {
-    autoplayTimer = setInterval(() => {
-      updateCarousel(currentIndex + 1);
-    }, 4500);
+  const hoverTarget = wrapper || track;
+  const onMouseEnter = () => {
+    isHovered = true;
+    stopAutoplay();
   };
-
-  const resetAutoplay = () => {
-    clearInterval(autoplayTimer);
+  const onMouseLeave = () => {
+    isHovered = false;
     startAutoplay();
   };
+  hoverTarget.addEventListener('mouseenter', onMouseEnter);
+  hoverTarget.addEventListener('mouseleave', onMouseLeave);
 
-  if (wrapper) {
-    wrapper.addEventListener('mouseenter', () => clearInterval(autoplayTimer));
-    wrapper.addEventListener('mouseleave', startAutoplay);
-  }
+  const onVisibilityChange = () => {
+    if (document.hidden) {
+      stopAutoplay();
+    } else if (!isHovered) {
+      normalizeBoundary();
+      startAutoplay();
+    }
+  };
+  document.addEventListener('visibilitychange', onVisibilityChange);
 
+  window.__cleanupProductCarousel = () => {
+    stopAutoplay();
+    if (transitionFallbackTimer) {
+      clearTimeout(transitionFallbackTimer);
+      transitionFallbackTimer = null;
+    }
+    document.removeEventListener('visibilitychange', onVisibilityChange);
+    hoverTarget.removeEventListener('mouseenter', onMouseEnter);
+    hoverTarget.removeEventListener('mouseleave', onMouseLeave);
+    track.removeEventListener('transitionend', onTransitionEnd);
+  };
+
+  setTranslate(trackIndex, false);
+  updateDots(0);
   startAutoplay();
 }

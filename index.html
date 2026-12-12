@@ -131,7 +131,10 @@
       if (benefitsMount) benefitsMount.innerHTML = UIComponents.renderBenefitsSection();
 
       const carouselMount = document.getElementById("carousel-mount");
-      if (carouselMount) carouselMount.innerHTML = UIComponents.renderProductCarousel();
+      if (carouselMount) {
+        carouselMount.innerHTML = UIComponents.renderProductCarousel();
+        if (typeof initProductCarousel === 'function') initProductCarousel();
+      }
 
       // Phase 3 Product Sections
       const productSectionsMount = document.getElementById("product-sections-mount");
